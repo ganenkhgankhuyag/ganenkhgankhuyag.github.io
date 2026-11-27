@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assembler & Multiprocess CPU Simulator</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <a href="../index.html">&larr; Back to portfolio</a>
+
+        <h1>Assembler & Multiprocess CPU Simulator</h1>
+        <p>C · Computer Architecture · Operating Systems</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Overview</h2>
+            <p>
+                An educational computing system developed across three
+                incremental projects, beginning with a two-pass assembler
+                and progressing to a multiprocess CPU simulator.
+            </p>
+            <p>
+                The system translates assembly instructions into machine
+                code and executes programs within a simulated CPU and
+                memory environment.
+            </p>
+        </section>
+
+        <section>
+            <h2>System Architecture</h2>
+
+            <article>
+                <h3>Assembler</h3>
+                <p>
+                    Parses assembly instructions, constructs a symbol
+                    table, resolves labels, and encodes instructions
+                    into 32-bit machine words.
+                </p>
+            </article>
+
+            <article>
+                <h3>CPU Simulator</h3>
+                <p>
+                    Implements instruction fetching, decoding and
+                    execution, with 16 registers, a program counter,
+                    an instruction register and simulated memory.
+                </p>
+            </article>
+
+            <article>
+                <h3>Process Management</h3>
+                <p>
+                    Supports multiple processes with independent saved
+                    CPU states, contiguous memory allocation,
+                    address translation and round-robin scheduling.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Instruction Set</h2>
+            <p>
+                The simulated architecture supports eight instructions:
+            </p>
+
+            <ul>
+                <li><code>add</code> — Addition</li>
+                <li><code>nand</code> — Bitwise NAND</li>
+                <li><code>addi</code> — Immediate addition</li>
+                <li><code>lw</code> — Load word</li>
+                <li><code>sw</code> — Store word</li>
+                <li><code>beq</code> — Branch if equal</li>
+                <li><code>jalr</code> — Jump and link register</li>
+                <li><code>halt</code> — Terminate process</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Interactive Demonstration</h2>
+
+            <article id="simulator-demo">
+                <h3>Browser-Based CPU Simulator</h3>
+                <p>
+                    An interactive demonstration is currently
+                    in development.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Testing</h2>
+            <p>
+                The project includes an automated test suite covering
+                22 assembler test cases and 7 multiprocess simulator
+                test cases.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Gan-Enkh Gankhuyag</p>
+        <a href="../index.html">Back to portfolio</a>
+    </footer>
+
+</body>
+</html>
